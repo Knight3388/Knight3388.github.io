@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ashish Kumar Kumawat</title>
-<meta name="description" content="PhD Researcher, AI/ML: Privacy-Preserving Audio Deepfake Detection">
+<meta name="description" content="PhD Researcher: Audio Deepfake Detection and Speech Privacy">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Ashish Kumar Kumawat">
-<meta property="og:description" content="PhD Researcher, AI/ML: Privacy-Preserving Audio Deepfake Detection">
+<meta property="og:description" content="PhD Researcher: Audio Deepfake Detection and Speech Privacy">
 <meta name="twitter:card" content="summary">
 <meta name="theme-color" content="#2563eb">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=&#x27;http://www.w3.org/2000/svg&#x27; viewBox=&#x27;0 0 64 64&#x27;%3E%3Crect width=&#x27;64&#x27; height=&#x27;64&#x27; rx=&#x27;14&#x27; fill=&#x27;%232563eb&#x27;/%3E%3Ctext x=&#x27;32&#x27; y=&#x27;43&#x27; font-size=&#x27;30&#x27; font-family=&#x27;sans-serif&#x27; font-weight=&#x27;700&#x27; text-anchor=&#x27;middle&#x27; fill=&#x27;white&#x27;%3EAK%3C/text%3E%3C/svg%3E">
@@ -106,15 +106,15 @@ footer { text-align: center; color: var(--muted); font-size: 0.8rem; padding: 20
 <header class="hero">
   
   <h1>Ashish Kumar Kumawat</h1>
-  <p class="tagline">PhD Researcher, AI/ML: Privacy-Preserving Audio Deepfake Detection</p>
+  <p class="tagline">PhD Researcher: Audio Deepfake Detection and Speech Privacy</p>
   <span class="muted">Hyderabad, India</span>
-  <nav class="links"><a class="pill" href="mailto:ashishkumawatrocks@gmail.com" target="_blank" rel="noopener">Email</a><a class="pill" href="https://linkedin.com/in/ashish-kumawat-695634198" target="_blank" rel="noopener">LinkedIn</a><a class="pill" href="https://github.com/Knight3388" target="_blank" rel="noopener">GitHub</a></nav>
+  <nav class="links"><a class="pill" href="mailto:ashish.kumawat.ml@gmail.com" target="_blank" rel="noopener">Email</a><a class="pill" href="https://www.linkedin.com/in/ashish-kumar-kumawat-ml/" target="_blank" rel="noopener">LinkedIn</a><a class="pill" href="https://github.com/Knight3388" target="_blank" rel="noopener">GitHub</a></nav>
 </header>
 
 
 <section id="about" class="card">
   <h2>About</h2>
-  <p>PhD researcher (3rd year, BITS Pilani) working on privacy-preserving audio deepfake detection. Also builds and runs 15+ custom Claude Code sub-agents that automate the lab&#x27;s HPC scheduling, code review, experiment diagnostics, and researcher onboarding.</p>
+  <p>PhD researcher (3rd year, BITS Pilani, Hyderabad Campus) working on audio deepfake detection and speech privacy: telling real voices from fake ones while limiting how much of the spoken content can be recovered from the detector&#x27;s features.</p>
 </section>
 
 
@@ -129,7 +129,7 @@ footer { text-align: center; color: var(--muted); font-size: 0.8rem; padding: 20
     </div>
     <div class="entry-dates">Aug 2024 - Present</div>
   </div>
-  <ul><li>Replaced a Transformer detector with a lightweight 2-layer Conformer encoder, achieving 3.83% EER at lower compute cost than the Transformer baselines tested, including higher-parameter configurations</li><li>Developed privacy-preserving audio deepfake detection achieving 4.72% EER / 0.9868 AUC under 20% waveform masking</li><li>Ran systematic ablations and experiments across masking rates, detector architectures, and neural audio codecs on multi-GPU servers (4x A6000) and an institutional Slurm HPC cluster; tracked runs with Weights &amp; Biases and presented findings at PhD progress seminars</li><li>Built and maintain 15+ custom Claude Code sub-agents covering HPC/GPU job orchestration across three environments, structural code review, experiment diagnostics, research-figure generation, and a self-service onboarding workflow for new lab members</li></ul>
+  <ul><li>Extended SafeEar (Li et al., CCS 2024), a privacy-preserving audio deepfake detector, by introducing masking of its codec features, and ran an ablation study on three public benchmarks: as the masking ratio increases, detection stays close to the unmasked model at first and then degrades steadily.</li><li>Built content-recovery attacks with Conformer and fine-tuned Whisper speech recognisers, and showed that a trained attacker still recovers most of the spoken words at every masking ratio tested, with repeated queries recovering more.</li><li>Found that telephone-band filtering and cross-dataset testing raise detection error sharply, and identified channel and cross-dataset robustness as the main open limitations.</li></ul>
 </article>
 
 </section>
@@ -143,7 +143,7 @@ footer { text-align: center; color: var(--muted); font-size: 0.8rem; padding: 20
     <h3>fsat-reimplementation</h3>
     <div class="entry-dates">2026</div>
   </div>
-  <p>Unofficial from-paper reimplementation of F-SAT (Zhang et al., ICLR 2025), a frequency-selective adversarial training method for deepfake audio detection. Includes a written replication report on ASVspoof2019: the clean-accuracy gain reproduces, but the paper&#x27;s band-selective advantage did not transfer across 5 paired seeds.</p>
+  <p>Reimplementation of F-SAT (Zhang et al., ICLR 2025), a frequency-selective adversarial training method for deepfake audio detection, first from the paper and then with the authors&#x27; settings, with a written replication report on ASVspoof 2019. In a five-seed paired evaluation the reported band-selective advantage was not reproduced: equal error rate differed from ordinary adversarial training by 0.05 percentage points (95% interval includes zero).</p>
   <a class="proj-link" href="https://github.com/Knight3388/fsat-reimplementation" target="_blank" rel="noopener">View &rarr;</a>
 </article>
 
@@ -152,7 +152,7 @@ footer { text-align: center; color: var(--muted); font-size: 0.8rem; padding: 20
 
 <section id="skills" class="card">
   <h2>Skills</h2>
-  <div class="skill-groups"><div class="skill-group"><h3>Claude Code</h3><div class="chips"><span class="chip">Custom sub-agent design</span><span class="chip">Multi-agent workflows</span><span class="chip">Prompt engineering</span><span class="chip">AI-assisted development</span><span class="chip">Research workflow automation</span></div></div><div class="skill-group"><h3>Research communication</h3><div class="chips"><span class="chip">Research onboarding tooling</span><span class="chip">Progress-seminar presentations</span><span class="chip">Literature surveys</span><span class="chip">Technical documentation</span></div></div><div class="skill-group"><h3>Languages &amp; frameworks</h3><div class="chips"><span class="chip">Python</span><span class="chip">PyTorch</span><span class="chip">NumPy</span><span class="chip">Pandas</span><span class="chip">Matplotlib/Seaborn</span><span class="chip">scikit-learn</span><span class="chip">LaTeX</span></div></div><div class="skill-group"><h3>Deep learning</h3><div class="chips"><span class="chip">Transformers</span><span class="chip">Conformer</span><span class="chip">CNNs</span><span class="chip">Self-supervised learning (HuBERT, wav2vec 2.0, M2D)</span><span class="chip">Neural audio codecs (EnCodec, RVQ)</span><span class="chip">Adversarial robustness</span></div></div><div class="skill-group"><h3>Evaluation &amp; statistics</h3><div class="chips"><span class="chip">AUC/ROC</span><span class="chip">EER</span><span class="chip">Hypothesis testing</span><span class="chip">Ablation design</span><span class="chip">Model benchmarking</span></div></div><div class="skill-group"><h3>Infrastructure</h3><div class="chips"><span class="chip">Linux</span><span class="chip">HPC clusters (Slurm)</span><span class="chip">Multi-GPU training</span><span class="chip">SSH-based multi-server orchestration</span><span class="chip">Git</span><span class="chip">Weights &amp; Biases</span></div></div></div>
+  <div class="skill-groups"><div class="skill-group"><h3>Research communication</h3><div class="chips"><span class="chip">Research onboarding tooling</span><span class="chip">Progress-seminar presentations</span><span class="chip">Literature surveys</span><span class="chip">Technical documentation</span></div></div><div class="skill-group"><h3>Languages &amp; frameworks</h3><div class="chips"><span class="chip">Python</span><span class="chip">PyTorch</span><span class="chip">NumPy</span><span class="chip">Pandas</span><span class="chip">Matplotlib/Seaborn</span><span class="chip">scikit-learn</span><span class="chip">LaTeX</span></div></div><div class="skill-group"><h3>Deep learning</h3><div class="chips"><span class="chip">Transformers</span><span class="chip">Conformer</span><span class="chip">CNNs</span><span class="chip">Self-supervised learning (HuBERT, wav2vec 2.0, M2D)</span><span class="chip">Neural audio codecs (EnCodec, RVQ)</span><span class="chip">Adversarial robustness</span></div></div><div class="skill-group"><h3>Evaluation &amp; statistics</h3><div class="chips"><span class="chip">AUC/ROC</span><span class="chip">EER</span><span class="chip">Hypothesis testing</span><span class="chip">Ablation design</span><span class="chip">Model benchmarking</span></div></div><div class="skill-group"><h3>Infrastructure</h3><div class="chips"><span class="chip">Linux</span><span class="chip">HPC clusters (Slurm)</span><span class="chip">Multi-GPU training</span><span class="chip">SSH-based multi-server orchestration</span><span class="chip">Git</span><span class="chip">Weights &amp; Biases</span></div></div><div class="skill-group"><h3>Claude Code</h3><div class="chips"><span class="chip">Custom sub-agent design</span><span class="chip">Multi-agent workflows</span><span class="chip">Prompt engineering</span><span class="chip">AI-assisted development</span><span class="chip">Research workflow automation</span></div></div></div>
 </section>
 
 <section id="education" class="card"><h2>Education</h2>
@@ -186,7 +186,7 @@ footer { text-align: center; color: var(--muted); font-size: 0.8rem; padding: 20
 
 <section id="contact" class="card contact">
   <h2>Get in touch</h2>
-  <nav class="links"><a class="pill" href="mailto:ashishkumawatrocks@gmail.com" target="_blank" rel="noopener">Email</a><a class="pill" href="https://linkedin.com/in/ashish-kumawat-695634198" target="_blank" rel="noopener">LinkedIn</a><a class="pill" href="https://github.com/Knight3388" target="_blank" rel="noopener">GitHub</a></nav>
+  <nav class="links"><a class="pill" href="mailto:ashish.kumawat.ml@gmail.com" target="_blank" rel="noopener">Email</a><a class="pill" href="https://www.linkedin.com/in/ashish-kumar-kumawat-ml/" target="_blank" rel="noopener">LinkedIn</a><a class="pill" href="https://github.com/Knight3388" target="_blank" rel="noopener">GitHub</a></nav>
 </section>
 
 </main>
